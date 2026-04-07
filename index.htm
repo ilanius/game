@@ -11,27 +11,15 @@
             <div id="map" class="zoom-intro"></div>
             <div id="player"></div>
         </div>
-
-        <div id="panel">
-            <h3>Utvecklingsdata</h3>
-            <p>Skalfaktor: <span id="out-scale"> </span>x</p>
-            <p>Spelare X (värld): <span id="out-x"> </span></p>
-            <p>Spelare Y (värld): <span id="out-y">  </span></p>
-            <p>Matris (X,Y): <span id="out-matrix">Laddar...</span></p>
-            <p>Kan gå hit: <span id="out-can-walk">-</span></p>
-        </div>
     </div>
-
     <div id="controls">
-        <button onclick="movePlayer(0, -1)">Upp (W)</button><br>
-        <button onclick="movePlayer(-1, 0)">Vänster (A)</button>
-        <button onclick="movePlayer(0, 1)">Ner (S)</button>
-        <button onclick="movePlayer(1, 0)">Höger (D)</button>
+        <button onclick="move(0, -1)">Upp (W)</button><br>
+        <button onclick="move(-1, 0)">Vänster (A)</button>
+        <button onclick="move(0, 1)">Ner (S)</button>
+        <button onclick="move(1, 0)">Höger (D)</button>
         <p> Start servern med: python -m http.server 8000 </p>
     </div>
-
     <canvas id="mapCanvas" style="display:none;"></canvas>
-
     <script src="script.js?v=1"></script>
 </body>
 </html>
